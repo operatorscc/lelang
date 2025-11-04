@@ -1,0 +1,52 @@
+{
+    "packages": {
+        "php": {
+            "version": "8.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php/php-src.git",
+                "reference": "8.0.0"
+            }
+        },
+        "guzzlehttp/guzzle": {
+            "version": "7.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/guzzle/guzzle.git",
+                "reference": "7.4.0"
+            }
+        },
+        "vlucas/phpdotenv": {
+            "version": "5.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vlucas/phpdotenv.git",
+                "reference": "5.4.0"
+            }
+        },
+        "monolog/monolog": {
+            "version": "2.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Seldaek/monolog.git",
+                "reference": "2.3.0"
+            }
+        }
+    },
+    "packages-dev": {
+        "phpunit/phpunit": {
+            "version": "9.5.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sebastianbergmann/phpunit.git",
+                "reference": "9.5.0"
+            }
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
